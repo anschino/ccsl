@@ -11,6 +11,14 @@ hide_footer: true
 
 # Domestic journals
 
+16. __Jihwan Moon__,        
+__"Detection Error Probability of Covert Communications via Multiple Disguised Full-Duplex Devices,"__       
+_submitted for possible publication_        
+
+15. __Jihwan Moon__, __Md Gulam Ishak__, Haneol Jang, and Taehoon Kim,        
+__"Covert Rate Maximization in Downlink Non-Orthogonal Multiple Access,"__       
+_submitted for possible publication_        
+
 14. Euntae Seo, Hoon Lee, __Jihwan Moon__, Byungju Lim, and Sangwon Hwang,      
 __"Task Offloading for Cooperative Multi-Hop Satellite Mobile Edge Computing Networks,"__     
 _to appear in The Journal of Korean Institute of Communications and Information Sciences (J-KICS)_       
