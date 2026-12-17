@@ -15,7 +15,7 @@ hide_footer: true
 __"Global Optimality of the Sum Covert Rate in Downlink Multiple Access Systems: TDMA and NOMA,"__       
 _submitted for possible publication_        
 
-26. Seoyeon Oh, Dabin Kim, Taehoon Kim, __Jihwan Moon__, and Haneol Jang1,      
+26. Seoyeon Oh, Dabin Kim, Taehoon Kim, __Jihwan Moon__, and Haneol Jang,      
 __"Tri-Harmony-NCD: Multi-View Relations and Trust-Gated Graph Decoding for Novel Class Discovery of Industrial Anomalies,"__       
 _submitted for possible publication_        
 
